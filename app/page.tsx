@@ -35,7 +35,7 @@ export default function HomePage() {
 
             <div className="mt-6 text-sm text-slate-600">
               Booking:{" "}
-              <a className="underline" href="mailto:michael.eligon@icloud.com">michael.eligon@icloud.com</a>{" "}
+              <a className="underline" href="mailto:michael@jaydentheactor.com">michael@jaydentheactor.com</a>{" "}
               • <a className="underline" href="tel:18134554441">813-455-4441</a>
             </div>
           </div>
