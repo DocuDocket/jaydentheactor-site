@@ -10,7 +10,7 @@ export default function ContactCard() {
           </div>
           <div className="flex flex-col gap-2 sm:items-end">
             <a className="rounded-xl bg-slate-900 px-5 py-3 text-center text-sm font-medium text-white hover:bg-slate-800"
-              href="mailto:michael.eligon@icloud.com?subject=Booking%20Inquiry%20for%20Jayden%20E.">
+              href="mailto:michael@jaydentheactor.com?subject=Booking%20Inquiry%20for%20Jayden%20E.">
               Email Booking
             </a>
             <a className="rounded-xl border border-slate-300 bg-white px-5 py-3 text-center text-sm font-medium text-slate-800 hover:bg-slate-50"
