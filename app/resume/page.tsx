@@ -97,7 +97,7 @@ export default function ResumePage() {
             </p>
 
             <div className="mt-5 flex flex-wrap justify-center gap-2 md:justify-start">
-              {["Playing Age: 8–12", "Non-Union", "Florida Based"].map(
+              {["Playing Age: 8–13", "Non-Union", "Florida Based"].map(
                 (item) => (
                   <span
                     key={item}
@@ -142,7 +142,7 @@ export default function ResumePage() {
         {[
           { number: credits.length, label: "Stage Productions", color: "text-blue-600" },
           { number: "2022", label: "Performing Since", color: "text-purple-600" },
-          { number: "8–12", label: "Playing Age", color: "text-orange-600" },
+          { number: "8–13", label: "Playing Age", color: "text-orange-600" },
         ].map((stat) => (
           <div
             key={stat.label}
