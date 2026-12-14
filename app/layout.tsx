@@ -8,7 +8,7 @@ import AnimatedBackground from "@/components/AnimatedBackground";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Jayden E. | Actor (Playing Age 8–12)",
+  title: "Jayden E. | Actor (Playing Age 8–13)",
   description: "Professional actor portfolio for Jayden E. (Playing Age 8–12).",
   metadataBase: new URL("https://jaydentheactor.com"),
 };
