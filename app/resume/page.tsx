@@ -45,7 +45,7 @@ const skillColors = [
 ];
 
 const specifications = [
-  { label: "Playing Age", value: "8–12" },
+  { label: "Playing Age", value: "8–13" },
   { label: "Union Status", value: "Non-Union" },
   { label: "Height", value: "4'8\"" },
   { label: "Weight", value: "71 lbs" },
