@@ -1,5 +1,5 @@
 const facts = [
-  { label: "Playing Age", value: "8–12" },
+  { label: "Playing Age", value: "8–13" },
   { label: "Union", value: "Non-Union" },
   { label: "Height", value: "56 in" },
   { label: "Hair / Eyes", value: "Dark Brown/Black • Brown" },
